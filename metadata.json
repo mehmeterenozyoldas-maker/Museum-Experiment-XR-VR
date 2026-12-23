@@ -1,0 +1,6 @@
+{
+  "name": "Personal Museum XR",
+  "description": "An immersive spatial museum built with XR Blocks featuring procedural 3D historical artifacts, Home Space browsing, Full Space pedestal inspection, and a Cinematic Gallery rotunda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
